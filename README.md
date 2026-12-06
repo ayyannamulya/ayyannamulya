@@ -2,7 +2,7 @@
   
 # Holla there, I'm Ayyanna Mulya 👋
 
-### AI Security Engineer & Researcher · Security Engineer · Software Engineer
+### AI Security Engineer & Researcher · AI Engineer · Security Engineer · Software Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://ayyanna-mulya.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/noviyartimulyadi)
@@ -184,14 +184,10 @@ const ayyannamulya = {
   role: ["AI Security Engineer", "AI Engineer", "Security Engineer"],
 
   aiSecurity: {
-    research:   ["Agentic AI Attack Chains", "Multi-agent Trust Collapse",
-                 "Tool-call & MCP Injection", "Indirect Prompt Injection",
-                 "Orchestration Privilege Escalation", "RAG Poisoning",
-                 "Membership Inference", "ML Supply Chain"],
-    offensive:  ["Red Team Evaluation Harnesses", "Exploit Development",
-                 "Attack Surface Analysis", "Attack Graph Analysis"],
-    defensive:  ["Payload Forensics", "Agent Trajectory Risk Detection",
-                 "Artifact Scanning"],
+    research:   ["Agentic AI Attack Chains", "Multi-agent Trust Collapse", "Tool-call & MCP Injection", "Indirect Prompt Injection",
+                 "Orchestration Privilege Escalation", "RAG Poisoning", "Membership Inference", "ML Supply Chain"],
+    offensive:  ["Red Team Evaluation Harnesses", "Exploit Development","Attack Surface Analysis", "Attack Graph Analysis"],
+    defensive:  ["Payload Forensics", "Agent Trajectory Risk Detection","Artifact Scanning"],
     frameworks: ["MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "CWE"],
     tools:      ["Garak", "AgentDojo"],
   },
