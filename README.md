@@ -177,34 +177,48 @@ const research = {
 ---
 ## 💼 Technical Expertise
 ```javascript
-const ayyannamulya = {
-  role: ["AI Security Engineer", "Software Engineer"],
+const rere = {
+  role: ["AI Security Engineer", "AI Engineer", "Security Engineer"],
 
-  security: {
-    research:    ["Agentic AI Attack Chains", "Multi-agent Trust Collapse",
+  aiSecurity: {
+    research:   ["Agentic AI Attack Chains", "Multi-agent Trust Collapse",
                  "Tool-call & MCP Injection", "Indirect Prompt Injection",
-                 "Orchestration Privilege Escalation", "RAG Poisoning"],
-    frameworks:  ["MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "CWE"],
-    tools:       ["Garak", "Burp Suite", "Metasploit", "Nmap", "Wireshark"],
+                 "Orchestration Privilege Escalation", "RAG Poisoning",
+                 "Membership Inference", "ML Supply Chain"],
+    offensive:  ["Red Team Evaluation Harnesses", "Exploit Development",
+                 "Attack Surface Analysis", "Attack Graph Analysis"],
+    defensive:  ["Payload Forensics", "Agent Trajectory Risk Detection",
+                 "Artifact Scanning"],
+    frameworks: ["MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "CWE"],
+    tools:      ["Garak", "AgentDojo"],
   },
 
-  engineering: {
-    stack:       ["TypeScript", "Python", "JavaScript", "Next.js", "React",
-                 "Node.js", "Express", "FastAPI", "PostgreSQL", "MongoDB",
-                 "Redis", "Tailwind"],
-    ai:          ["LangChain", "LangGraph", "CrewAI", "MCP",
-                 "OpenAI", "Gemini", "Claude", "Vercel AI SDK"],
-    devops:      ["Docker", "GitHub Actions", "GCP", "Vercel"],
+  aiEngineering: {
+    agents:        ["LangChain", "LangGraph", "CrewAI", "MCP", "Vercel AI SDK"],
+    models:        ["OpenAI", "Gemini", "Claude", "Groq", "HuggingFace"],
+    observability: ["Langfuse", "LangSmith"],
+    data:          ["ChromaDB", "PennyLane"],
+    work:          ["LLM Pipelines", "Agent Harnesses", "Evaluation Frameworks",
+                    "Detection Models"],
   },
 
-  network: {
-    stack:       ["Cisco", "Mikrotik", "TCP/IP", "Routing & Switching"],
-    certs:       ["CyberOps Associate", "CCNA Enterprise", "CCNA Intro",
-                 "CCNA Switching & Routing", "Cybersecurity Essentials"],
+  securityEngineering: {
+    tools:    ["Burp Suite", "Metasploit", "Nmap", "Wireshark", "SIEM"],
+    network:  ["Cisco", "MikroTik", "TCP/IP", "Routing & Switching"],
+    practice: ["Threat Modeling", "Cyber Kill Chain Simulation",
+               "Exfiltration, C2 & Lateral Movement Analysis"],
+    certs:    ["CyberOps Associate", "CCNA Enterprise", "CCNA Intro",
+               "CCNA Switching & Routing", "Cybersecurity Essentials"],
   },
 
-  mindset:       "Attacker-first. Every system is a target until proven otherwise.",
-  availability:  ["AI Security Engineer", "Security Engineer", "Software Engineer"],
+  softwareEngineering: {
+    stack:  ["Python", "TypeScript", "JavaScript", "Node.js", "FastAPI",
+             "Next.js", "React", "PostgreSQL", "MongoDB", "Redis"],
+    devops: ["Docker", "GitHub Actions", "GCP", "Vercel"],
+  },
+
+  mindset:      "Attacker-first. Every system is a target until proven otherwise.",
+  availability: ["AI Security Engineer", "AI Engineer", "Security Engineer"],
 };
 ```
 
