@@ -154,13 +154,16 @@ production. Not tutorials. Not templates.
 ### 🔬 Security Research & Advisories
 ```javascript
 const research = {
-  focus:    "Production agentic systems — tool-use pipelines, multi-agent orchestration, " +
+  focus:    "Production agentic systems: tool-use pipelines, multi-agent orchestration, " +
             "and LLM-powered automation where trust boundaries collapse under adversarial pressure.",
-  contains: "A growing collection of independent security research — each piece " +
-            "independently scoped, adversarially framed, and mapped to industry taxonomies.",
+  approach: "Engineering-led research. Each piece is independently scoped, adversarially framed, " +
+            "and backed by working code, reproducible evidence, and a stated method and limitations.",
+  mapping:  ["MITRE ATLAS", "OWASP LLM Top 10", "CWE"],
+  output:   ["Attack PoCs", "Evaluation Harnesses", "Detection Tooling",
+             "Write-ups", "Advisories"],
   domains:  ["AI Red Teaming", "Agentic Pipelines", "MCP Security",
              "ML Supply Chain", "Prompt Injection", "Multi-Agent Systems",
-             "Trust Boundaries", "LLM Evaluation"],
+             "Trust Boundaries", "Membership Inference", "LLM Evaluation"],
 };
 ```
 <div align="center">
@@ -177,7 +180,7 @@ const research = {
 ---
 ## 💼 Technical Expertise
 ```javascript
-const rere = {
+const ayyannamulya = {
   role: ["AI Security Engineer", "AI Engineer", "Security Engineer"],
 
   aiSecurity: {
