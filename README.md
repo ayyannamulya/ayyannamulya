@@ -14,19 +14,25 @@
 
 ## 👨‍💻 About Me
 
-## AI Security Engineer and Researcher | Adversarial AI, LLM and Agentic Systems
+AI security engineer and researcher, red teaming LLM agents to find how agentic systems break under attack. The findings drive the testing tools, and the tools produce the evidence for research. That research feeds back into detection that catches what gets through.
 
-🧠 AI Security Engineer and Researcher focused on the security of LLM integrated and agentic AI systems. Research centers on adversarial testing, exploit development, and attack surface analysis, with purpose built frameworks designed to expose exploitable behavior beyond conventional security assessments. Findings are mapped to MITRE ATLAS, OWASP LLM Top 10, and CWE where applicable.
+### 🔐 Offensive Security
+Indirect prompt injection (URLs, tool output, protocol metadata), rogue MCP servers, multi-agent trust collapse, and poisoned ML artifacts. Attack-graph analysis of agent and MCP trust relationships, computing shortest compromise paths the way BloodHound does for Active Directory.
 
-🌐 The security research is grounded in hands on network engineering across routing, switching, and infrastructure, with experience in Cisco and MikroTik environments. This foundation enables analysis of attack paths across both application and network layers, including data exfiltration, command and control channels, and lateral movement.
+### 🛡️ Defensive Engineering
+Detection and forensics built from the attacks studied offensively. Obfuscated injection payloads are unpacked without an LLM in the loop, so the payload cannot manipulate its own analysis. Agent behavior is reconstructed as a timeline for post-incident forensics, and a trajectory model flags unsafe behavior from the earliest steps. A scanner checks HuggingFace model artifacts for tampering before they enter a pipeline.
 
-⚙️ Production systems and security tooling are developed primarily with Python and TypeScript. A software engineering background spanning applications, APIs, infrastructure, and security tooling provides the engineering perspective required to assess how AI systems are built, deployed, and ultimately exploited.
+### 🔬 Research
+Working code and reproducible evidence, mapped to MITRE ATLAS, OWASP LLM Top 10, and CWE. Current work: an LLM-based auditor and benchmark for rounding direction bugs in smart contracts (OWASP SC07:2026), evaluated with a contamination split methodology.
 
-🔬 Current research focuses on arithmetic rounding direction vulnerabilities in smart contracts, aligned with OWASP SC07:2026. An LLM based rounding direction auditor and benchmark is being developed using a contamination split evaluation methodology.
- 
-🔍 `Agentic AI Security` · `MCP Injection` · `Multi-Agent Trust Collapse` · `Prompt Injection` · `ML Supply Chain` · `OWASP LLM Top 10` · `MITRE ATLAS`
- 
-💼 **Open to:** AI Security Engineer · Security Researcher · Security Engineer
+### ⚙️ Engineering Foundation
+Python and TypeScript, with AI built into the development workflow. Network engineering depth (Cisco, MikroTik) for following an attack from the prompt down to the wire: exfiltration, command and control, lateral movement.
+
+### 🔍 Focus Areas
+`Agentic AI Security` · `Red Teaming` · `Threat Modeling` · `Prompt Injection` · `MCP Security` · `Multi-Agent Trust Collapse` · `ML Supply Chain` · `Membership Inference` · `OWASP LLM Top 10` · `MITRE ATLAS`
+
+### 💼 Open To
+AI Security Engineer · AI Security Researcher · Security Engineer · Freelance AI security consulting
 
 ---
 
